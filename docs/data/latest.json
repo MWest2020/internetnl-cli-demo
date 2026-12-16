@@ -1,21 +1,21 @@
 {
   "endpoint": "api.westerweel.work",
-  "timestamp": "2026-12-15T05:18:37.740152+00:00",
+  "timestamp": "2026-12-16T05:18:31.648628+00:00",
   "api_version": "2.7.0",
-  "request_id": "0fdef9c2f2a3c08cbef9bdbcc86a8f90",
+  "request_id": "95e226066b50b97d2d433102472dc223",
   "request": {
-    "name": "demo-showcase 2026-12-15",
-    "submit_date": "2026-12-15T05:17:08.100418+00:00",
-    "finished_date": "2026-12-15T05:18:37.740152+00:00",
+    "name": "demo-showcase 2026-12-16",
+    "submit_date": "2026-12-16T05:17:01.798921+00:00",
+    "finished_date": "2026-12-16T05:18:31.648628+00:00",
     "request_type": "web",
     "status": "done",
-    "request_id": "0fdef9c2f2a3c08cbef9bdbcc86a8f90"
+    "request_id": "95e226066b50b97d2d433102472dc223"
   },
   "domains": {
     "api.westerweel.work": {
       "status": "ok",
       "report": {
-        "url": "https://netnl.westerweel.work/site/api.westerweel.work/796/"
+        "url": "https://netnl.westerweel.work/site/api.westerweel.work/799/"
       },
       "scoring": {
         "percentage": 79
@@ -205,7 +205,7 @@
     "westerweel.work": {
       "status": "ok",
       "report": {
-        "url": "https://netnl.westerweel.work/site/westerweel.work/797/"
+        "url": "https://netnl.westerweel.work/site/westerweel.work/800/"
       },
       "scoring": {
         "percentage": 78
@@ -395,10 +395,10 @@
     "netnl.westerweel.work": {
       "status": "ok",
       "report": {
-        "url": "https://netnl.westerweel.work/site/netnl.westerweel.work/798/"
+        "url": "https://netnl.westerweel.work/site/netnl.westerweel.work/801/"
       },
       "scoring": {
-        "percentage": 55
+        "percentage": 64
       },
       "results": {
         "categories": {
@@ -565,8 +565,8 @@
             "verdict": "good"
           },
           "web_rpki_valid": {
-            "status": "error",
-            "verdict": "not-tested"
+            "status": "passed",
+            "verdict": "good"
           },
           "web_ns_rpki_exists": {
             "status": "passed",
