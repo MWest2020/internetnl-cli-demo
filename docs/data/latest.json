@@ -1,21 +1,21 @@
 {
   "endpoint": "api.westerweel.work",
-  "timestamp": "2026-12-25T05:18:38.584509+00:00",
+  "timestamp": "2026-12-26T05:18:38.951178+00:00",
   "api_version": "2.7.0",
-  "request_id": "e2d774c40cba8b74ca1a7c08dd920558",
+  "request_id": "713c02f1f626910e54d23fad847230da",
   "request": {
-    "name": "demo-showcase 2026-12-25",
-    "submit_date": "2026-12-25T05:17:09.351730+00:00",
-    "finished_date": "2026-12-25T05:18:38.584509+00:00",
+    "name": "demo-showcase 2026-12-26",
+    "submit_date": "2026-12-26T05:17:09.146380+00:00",
+    "finished_date": "2026-12-26T05:18:38.951178+00:00",
     "request_type": "web",
     "status": "done",
-    "request_id": "e2d774c40cba8b74ca1a7c08dd920558"
+    "request_id": "713c02f1f626910e54d23fad847230da"
   },
   "domains": {
     "api.westerweel.work": {
       "status": "ok",
       "report": {
-        "url": "https://netnl.westerweel.work/site/api.westerweel.work/830/"
+        "url": "https://netnl.westerweel.work/site/api.westerweel.work/833/"
       },
       "scoring": {
         "percentage": 96
@@ -205,7 +205,7 @@
     "westerweel.work": {
       "status": "ok",
       "report": {
-        "url": "https://netnl.westerweel.work/site/westerweel.work/831/"
+        "url": "https://netnl.westerweel.work/site/westerweel.work/834/"
       },
       "scoring": {
         "percentage": 95
@@ -395,7 +395,7 @@
     "netnl.westerweel.work": {
       "status": "ok",
       "report": {
-        "url": "https://netnl.westerweel.work/site/netnl.westerweel.work/832/"
+        "url": "https://netnl.westerweel.work/site/netnl.westerweel.work/835/"
       },
       "scoring": {
         "percentage": 72
